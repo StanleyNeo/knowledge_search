@@ -1,1 +1,24 @@
+# .gitignore
+# Virtual environment
 kb_env/
+venv/
+ENV/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Database files (these are machine-specific)
+*.db
+*.faiss
+*.faiss.ids
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
